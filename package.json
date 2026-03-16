@@ -1,0 +1,34 @@
+{
+  "name": "feishu-callback-server",
+  "version": "1.0.0",
+  "description": "飞书卡片回调处理服务 - 支持 Form 表单、防重复提交、数据持久化",
+  "main": "feishu-callback-server.js",
+  "scripts": {
+    "start": "node feishu-callback-server.js",
+    "dev": "nodemon feishu-callback-server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "callback",
+    "form",
+    "interactive-card"
+  ],
+  "author": "Tom Song",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomsong2025/feishucallback.git"
+  }
+}
