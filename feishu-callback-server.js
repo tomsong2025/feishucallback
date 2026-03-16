@@ -7,8 +7,13 @@ const path = require('path');
 const app = express();
 app.use(express.json());
 
-const APP_ID = 'cli_a9164c81c0b89bb6';
-const APP_SECRET = 'HC5qVgNdHCTe8ulnHqKJGdW6vuGPAc2l';
+// 从环境变量读取敏感信息（不要硬编码在代码中！）
+const APP_ID = process.env.FEISHU_APP_ID || 'cli_a9164c81c0b89bb6';
+const APP_SECRET = process.env.FEISHU_APP_SECRET || process.env.APP_SECRET || '';
+
+if (!APP_SECRET) {
+  console.warn('⚠️  警告：FEISHU_APP_SECRET 未设置，请通过环境变量配置');
+}
 
 // 数据文件路径
 const dataPath = path.join(__dirname, 'submissions.json');
